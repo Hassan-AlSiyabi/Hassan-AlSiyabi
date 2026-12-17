@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Hassan Al Siyabi 👋
 
-<!--
-**Hassan-AlSiyabi/Hassan-AlSiyabi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student at UTAS Muscat and IT trainee from Oman, with hands-on experience in IT support, infrastructure, and system administration.
 
-Here are some ideas to get you started:
+- 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/hassan-alsiyabi)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+
+React · JavaScript · Java · Python · PHP · MySQL · Oracle PL/SQL · Linux · HTML · Hyper-V · Gradio
+
+## Featured project
+
+### [Smart Waste Classification](https://github.com/Hassan-AlSiyabi/Smart-Waste-Classification)
+Deep Learning project comparing a Custom CNN with MobileNetV2 across six waste classes, with a Gradio demo.
